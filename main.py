@@ -5,6 +5,7 @@ from database import create_db_and_tables, get_session
 
 app = FastAPI()
 
+# aiued
 TEMPLATES = ["出発","帰宅","就寝"]
 
 class MessageCreate(BaseModel):
