@@ -1,10 +1,9 @@
-from fastapi import FastAPI
-from pydantic import BaseModel
-from datetime import datetime
+from fastapi import FastAPI, Depends
+from sqlmodel import Session, select
+from models import User
+from database import create_db_and_tables, get_session
 
 app = FastAPI()
-
-messages_db = []
 
 TEMPLATES = ["出発","帰宅","就寝"]
 
